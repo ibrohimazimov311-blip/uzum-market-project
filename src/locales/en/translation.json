@@ -1,0 +1,74 @@
+{
+  "navbar": {
+    "search_placeholder": "Search products and categories",
+    "login": "Sign In",
+    "favorites": "Favorites",
+    "cart": "Cart",
+    "catalog": "Catalog",
+    "download": "Download",
+    "home": "Home",
+    "cabinet": "Account"
+  },
+  "navbar_bottom": {
+    "summer_sale": "Summer Sales",
+    "football": "Football",
+    "summer_collection": "Summer Collections",
+    "low_price": "Low Price Guarantee",
+    "beauty": "Your Beauty",
+    "furniture": "Furniture",
+    "tourism": "Tourism, Fishing & Hunting",
+    "electronics": "Electronics",
+    "more": "More"
+  },
+  "auth": {
+    "title": "Sign in to Uzum Market",
+    "phone_placeholder": "+998 00 000-00-00",
+    "get_code": "Get Code",
+    "agreement": "By continuing, I agree to the personal data processing policy and the Uzum ID public offer",
+    "what_is_uzum_id": "What is Uzum ID?"
+  },
+  "cart": {
+    "empty_title": "Your cart is currently empty",
+    "empty_desc": "Start from the home page — find the product you need via search or browse collections",
+    "home_btn": "Home",
+    "items_count": "{{count}} item(s) in cart",
+    "order_title": "Your Order",
+    "products": "Products",
+    "total": "Total",
+    "payment": "Payment",
+    "checkout_btn": "Proceed to Checkout",
+    "delete": "Remove",
+    "currency": "UZS",
+    "without_card": "Without Uzum card"
+  },
+  "heart": {
+    "empty_title": "Your favorite items will be saved here",
+    "empty_desc": "Click ♡ on items you usually order or want to buy later",
+    "add_to_cart": "Add to Cart",
+    "reviews": "reviews",
+    "per_month": "UZS/month"
+  },
+  "footer": {
+    "about_us": "About Us",
+    "delivery_points": "Pickup Points",
+    "careers": "Careers",
+    "for_users": "For Buyers",
+    "contact_us": "Contact Us",
+    "faq": "FAQ",
+    "for_business": "For Business",
+    "sell_on_uzum": "Sell on Uzum",
+    "seller_cabinet": "Seller Cabinet",
+    "open_pickup": "Open a Pickup Point",
+    "download_app": "Download the App",
+    "social_title": "Uzum on Social Media",
+    "privacy": "Privacy Policy",
+    "user_agreement": "User Agreement",
+    "data_policy": "PERSONAL DATA PROCESSING POLICY",
+    "copyright": "«2026© LLC JSC «UZUM MARKET». TIN 309376127. All rights reserved»"
+  },
+  "product": {
+    "tomorrow": "Tomorrow",
+    "add_to_cart": "Add to Cart",
+    "reviews": "reviews"
+  }
+}

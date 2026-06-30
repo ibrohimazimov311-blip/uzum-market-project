@@ -1,0 +1,174 @@
+.katalog {
+    width: 100%;
+    height: auto;
+    background: white;
+    position: absolute;
+    top: 100px;
+    left: 0;
+    z-index: 10;
+    box-shadow: 0 16px 16px -16px rgba(0, 0, 0, 0.3);
+}
+
+.katalog__main {
+    width: 65%;
+    height: 900px;
+    /* border: 1px solid red; */
+    margin: 10px auto;
+    display: flex;
+    align-items: center;
+}
+
+.log__sidebar {
+    width: 25%;
+    height: 900px;
+    border-right: 1px solid rgb(204, 203, 203);
+}
+
+.log__menu {
+    width: 75%;
+    height: 900px;
+    /* border: 1px solid green; */
+}
+
+.sidebar__item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    background: #fff;
+    margin-top: 10px;
+    padding: 0 10px 0 0;
+    border: none;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.item img {
+    width: 32px;
+    height: 32px;
+}
+
+.sidebar__item .arrow {
+    font-size: 20px;
+    color: gray;
+}
+
+
+
+.log__content {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    line-height: 30px;
+    position: relative;
+    left: 50px;
+}
+
+
+.log__menu h1 {
+    margin-left: 50px;
+    margin-top: 20px;
+}
+
+.log__menu h1 {
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.log__menu .log__item a {
+    color: #7e818c;
+    text-decoration: none;
+}
+
+.log__menu .log__item h3 {
+    font-size: 14px;
+    color: #1f2026;
+    margin-top: 20px;
+}
+
+.log__item {
+    width: 100%;
+}
+
+
+
+.modal__search{
+    width: 95%;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #cbcbcd;
+    border-radius: 7px;
+    margin-top: 5px;
+    overflow: hidden;
+    display: none;
+}
+.modal__search input{
+    flex: 1;
+    height: 35px;
+    outline: none;
+    font-size: 16px;
+    background: #cbcbcd;
+    border: none;
+}
+.modal__search span{
+    width: 50px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+@media screen and (max-width:1520px) {
+    .katalog__main {
+        width: 80%;
+    }
+}
+@media screen and (max-width:1280px) {
+    .log__item:nth-last-child(1) {
+        display: none;
+    }
+}
+@media screen and (max-width:1270px) {
+    .katalog__main {
+        width: 95%;
+    }
+}
+@media screen and (max-width:1000px) {
+    .log__menu {
+        display: none;
+    }
+    .log__sidebar {
+        width: 100%;
+        position: fixed;
+        top: 0px;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+
+        background: white;
+        z-index: 99999;
+        overflow-y: auto;
+    }
+    .katalog {
+        position: absolute;
+        top: 120px;
+    }
+
+    .modal__search {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}

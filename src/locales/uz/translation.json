@@ -1,0 +1,74 @@
+{
+  "navbar": {
+    "search_placeholder": "Mahsulotlar va turkumlar izlash",
+    "login": "Kirish",
+    "favorites": "Saralangan",
+    "cart": "Savat",
+    "catalog": "Katalog",
+    "download": "Yuklab olish",
+    "home": "Bosh sahifa",
+    "cabinet": "Kabinet"
+  },
+  "navbar_bottom": {
+    "summer_sale": "Yozgi chegirmalar",
+    "football": "Futbol",
+    "summer_collection": "Yozgi kolleksiyalar",
+    "low_price": "Arzon narxlar kafolati",
+    "beauty": "Sizning go'zalligingiz",
+    "furniture": "Mebel",
+    "tourism": "Turizm, baliq ovi va ovchilik",
+    "electronics": "Elektronika",
+    "more": "Yana"
+  },
+  "auth": {
+    "title": "Uzum Market'ga kirish",
+    "phone_placeholder": "+998 00 000-00-00",
+    "get_code": "Kodni olish",
+    "agreement": "Davom etgan holda men shaxsiy ma'lumotlarni qayta ishlash siyosatiga rozilik bildiraman va Uzum ID ommaviy oferta bilan rozi bo'laman",
+    "what_is_uzum_id": "Uzum ID nima?"
+  },
+  "cart": {
+    "empty_title": "Savatingiz hozircha bo'sh",
+    "empty_desc": "Bosh sahifadan boshlang — kerakli tovarni qidiruv orqali topishingiz yoki to'plamlarni ko'rishingiz mumkin",
+    "home_btn": "Bosh sahifa",
+    "items_count": "Savatda {{count}} ta mahsulot mavjud",
+    "order_title": "Buyurtmangiz",
+    "products": "Mahsulotlar",
+    "total": "Jami",
+    "payment": "To'lov",
+    "checkout_btn": "Rasmiylashtirishga o'tish",
+    "delete": "Yo'q qilish",
+    "currency": "so'm",
+    "without_card": "Uzum kartasiz"
+  },
+  "heart": {
+    "empty_title": "Bu yerda sevimli tovarlaringizni saqlab qo'yamiz",
+    "empty_desc": "Odatda buyurtma qiladigan yoki keyinroq sotib olishni istagan tovarlarda ♡ belgisini bosing",
+    "add_to_cart": "Savatga",
+    "reviews": "sharhlar",
+    "per_month": "so'm/oyiga"
+  },
+  "footer": {
+    "about_us": "Biz haqimizda",
+    "delivery_points": "Topshirish punktlari",
+    "careers": "Vakansiyalar",
+    "for_users": "Foydalanuvchilarga",
+    "contact_us": "Biz bilan bog'lanish",
+    "faq": "Savol-javob",
+    "for_business": "Tadbirkorlarga",
+    "sell_on_uzum": "Uzumda soting",
+    "seller_cabinet": "Sotuvchi kabineti",
+    "open_pickup": "Topshirish punktini ochish",
+    "download_app": "Ilovani yuklab olish",
+    "social_title": "Uzum ijtimoiy tarmoqlarda",
+    "privacy": "Maxfiylik kelishuvi",
+    "user_agreement": "Foydalanuvchi kelishuvi",
+    "data_policy": "SHAXSIY MA'LUMOTLARNI QAYTA ISHLASH NIZOMI",
+    "copyright": "«2026© XK MCHJ «UZUM MARKET». STIR 309376127. Barcha huquqlar himoyalangan»"
+  },
+  "product": {
+    "tomorrow": "Ertaga",
+    "add_to_cart": "Savatga qo'shish",
+    "reviews": "sharhlar"
+  }
+}

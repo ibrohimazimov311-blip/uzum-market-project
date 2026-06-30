@@ -1,0 +1,110 @@
+.banner__swiper {
+    width: 65%;
+    height: auto;
+    /* border: 1px solid red; */
+    margin: 10px auto;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+
+  /* Center slide text vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.banner__end {
+    width: 65%;
+    height: 100px;
+    margin: auto;
+    /* border: 1px solid red; */
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+.banner__end .card {
+    width: 301px;
+    height: auto;
+    border-radius: 20px;
+    padding: 10px;
+    display: flex;
+    font-weight: 500;
+    font-size: 14px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #efefef;
+}
+
+.banner__end .card img {
+    width: 40px;
+}
+
+
+.swiper-button-prev,
+.swiper-button-next {
+    width: 40px !important;
+    height: 40px !important;
+    background: #ddd;
+    color: #000;
+    border-radius: 50%;
+    border: 7px solid #ddd;
+    opacity: 0.5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+    font-size: 14px !important;
+    font-weight: 700;
+}
+
+
+@media screen and (max-width: 1520px)  {
+    .banner__swiper {
+        width: 80%;
+    }
+    .banner__end {
+        width: 80%;
+    }
+}
+@media screen and (max-width: 1270px)  {
+    .banner__swiper {
+        width: 95%;
+        margin: auto;
+    }
+    .banner__end {
+        width: 95%;
+    }
+}
+
+@media screen and (max-width: 960px)  {
+    .banner__end {
+        display: none;
+    }
+}
